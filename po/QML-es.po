@@ -331,10 +331,12 @@ msgstr "Validación cruzada (predicciones históricas simuladas)"
 
 msgctxt "DataLibrary|"
 msgid "JASP Webpage Visits"
-msgstr ""
+msgstr "Visitas a la página web de JASP"
 
 msgctxt "DataLibrary|"
 msgid ""
 "Number of visits to the JASP website from January to October 2020.<br><br> "
 "<i>Data set collected by the JASP team.</i>"
 msgstr ""
+"Número de visitas al sitio web de JASP de enero a octubre de 2020.<br><br> "
+"<i>Conjunto de datos recopilado por el equipo de JASP.</i>"
